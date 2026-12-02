@@ -1,0 +1,18 @@
+{
+  "name": "ezdxf",
+  "version": "1.0.0",
+  "title": "مكتبة ezdxf للغة APL",
+  "description": "ملفات DXF. كلمات عربية للغة APL تلف حزمة ezdxf.",
+  "entry": "ezdxf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ezdxf"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ezdxf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ezdxf"
+}
